@@ -1,0 +1,103 @@
+:root{
+  --bg: #f7faf9;
+  --card: #ffffff;
+  --accent: #2d9cdb;
+  --muted: #666;
+  --success: #2e8b57;
+  --danger: #c0392b;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  background: linear-gradient(180deg,#eef2f6 0%,var(--bg) 100%);
+  color:#222;
+  padding:24px;
+}
+
+.container{
+  max-width:760px;
+  margin:24px auto;
+  background:var(--card);
+  padding:28px;
+  border-radius:12px;
+  box-shadow: 0 6px 18px rgba(20,30,50,0.08);
+}
+
+h1{
+  margin:0 0 14px;
+  font-size:1.5rem;
+}
+
+#inputsContainer{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  margin-bottom:16px;
+}
+
+.nota-row{
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+
+.nota-row label{
+  min-width:56px;
+  font-size:0.95rem;
+  color:var(--muted);
+}
+
+.nota-row input[type="number"]{
+  flex:1;
+  padding:8px 10px;
+  border:1px solid #d8dee6;
+  border-radius:6px;
+  font-size:1rem;
+}
+
+.controls{
+  display:flex;
+  gap:8px;
+  margin-bottom:14px;
+}
+
+button{
+  padding:8px 12px;
+  border-radius:8px;
+  border:1px solid transparent;
+  background:#e6eef6;
+  cursor:pointer;
+}
+
+button.primary{
+  background:var(--accent);
+  color:#fff;
+  border-color:rgba(0,0,0,0.04);
+}
+
+button:active{transform:translateY(1px)}
+
+#resultado{
+  margin-top:8px;
+  padding:12px;
+  border-radius:8px;
+  background:#fcfdff;
+  min-height:48px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:600;
+}
+
+.result-number{
+  font-size:1.4rem;
+}
+
+small.error{
+  display:block;
+  color:var(--danger);
+  font-weight:600;
+  margin-top:6px;
+}
